@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tab Menu</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <div class="Umumi">
+    <div class="tab-menu" >
+        <div class="tab">
+  <button class="tab-button" onclick="openCity(event, 'London')">London</button>
+  <button class="tab-button" onclick="openCity(event, 'Paris')">Paris</button>
+  <button class="tab-button" onclick="openCity(event, 'Tokyo')">Tokyo</button>
+</div>
+    </div>
+    <div id="London" class="tab-content">
+        <h1>London</h1>
+        <p>London is the capital city of England.</p>
+    </div>
+    <div id="Paris" class="tab-content">
+        <h1>Paris</h1>
+        <p>Paris is the capital city of France.</p>
+    </div>
+    <div id="Tokyo" class="tab-content">
+        <h1>Tokyo</h1>
+        <p>Tokyo is the capital city of Japan.</p>
+    </div>
+    </div>
+</body>
+<script src="./assets/js/script.js"></script>
+</html>

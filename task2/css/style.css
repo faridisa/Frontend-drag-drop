@@ -1,0 +1,49 @@
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: sans-serif; padding: 24px; background: #f5f5f5; }
+
+    .pool {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 14px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      background: #fff;
+    }
+
+    .chip {
+      padding: 8px 14px;
+      border: 1px solid #ccc;
+      background: #f9f9f9;
+      font-size: 13px;
+      cursor: grab;
+    }
+    .chip:active { cursor: grabbing; }
+    .chip.dragging { opacity: 0.3; }
+
+    .zones {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .zone {
+      min-height: 160px;
+      border: 1px solid #ccc;
+      background: #fff;
+      padding: 10px;
+    }
+
+    .zone-title {
+      font-size: 12px;
+      color: #888;
+      margin-bottom: 8px;
+    }
+
+    .zone-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+
